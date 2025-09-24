@@ -1,11 +1,14 @@
-# 🚀 GitHubers – Sprint 1 Meeting Minutes  
-*(September 11 – September 25, 2025)*  
+# 📑 GitHubers – Meeting Minutes  
 <a name="top"></a>
 
-Welcome to the official documentation of our **Sprint 1 meeting minutes**.  
+Welcome to the official documentation of our **meeting minutes**.  
 This section provides a **structured overview** of each meeting, including **meeting information, roll call, progress reports, issues encountered, and shared information**.  
 
 Each meeting is documented in a **consistent format**, allowing quick navigation and clear reference for all team members.  
+
+---
+
+# 🚀 Sprint 1 (September 11 – September 25, 2025)  
 
 ---
 
@@ -114,7 +117,7 @@ Each meeting is documented in a **consistent format**, allowing quick navigation
 
 ---
 
-# 📊 Sprint 1 – Summary (September 2025)  
+# 📊 Sprint 1 – Summary  
 - ✅ **Team setup & communication established** (Meeting 1.1).  
 - ✅ **GitHub infrastructure ready** (repos, tech stack, README – Meeting 1.2).  
 - ⏳ **Sprint issue refinement & contribution tracking in progress** (Meeting 1.3).  
