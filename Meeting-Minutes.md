@@ -52,7 +52,7 @@ Each meeting is documented in a **consistent format**, allowing quick navigation
 - **Format:** In Person  
 
 ### Roll Call  
-- ✅ Present: All members  
+- ✅ Present: Ranjit, Gunkeet, Arnav, Kevin, Saad, Lorne, Wijdane 
 - ❌ Absent: –  
 
 ### Progress Report  
@@ -124,10 +124,3 @@ Each meeting is documented in a **consistent format**, allowing quick navigation
 - 🚧 Pending tasks: issue cleanup, subtasks distribution, contribution logs, and completion of first subtasks.  
 
 [🔼 Back to Top](#top)
-
----
-
-✨ This format provides:  
-- **Consistency**: Every meeting documented under the same structure.  
-- **Readability**: Key details clearly highlighted with icons and sections.  
-- **Traceability**: Action items linked to responsible team members.
