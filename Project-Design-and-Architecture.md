@@ -11,5 +11,5 @@ It focuses on **how the system is structured**, **how components interact**, and
 ```text
 +-----------------------+        +------------------ ---+        +----------------+
 |    Frontend (UI)      | <----> |     Backend (API)    | <----> | Database Layer |
-| React.js (HTML Pages) |        | Express.js (Node.js) |        |    PostgreSQL  |
+| React.js (HTML Pages) |        | Express.js (Node.js) |        |   PostgreSQL   |
 +-----------------------+        +----------------------+        +----------------+
