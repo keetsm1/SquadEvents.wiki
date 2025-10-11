@@ -1,10 +1,10 @@
 # 📑 GitHubers – Meeting Minutes  
 <a name="top"></a>
 
-Welcome to the official documentation of our **meeting minutes**.  
-This section provides a **structured overview** of each meeting, including **meeting information, roll call, progress reports, issues encountered, and shared information**.  
+Welcome to the official documentation of our meeting minutes.  
+This section provides a structured overview of each meeting, including meeting information, roll call, progress reports, issues encountered, and shared information.  
 
-Each meeting is documented in a **consistent format**, allowing quick navigation and clear reference for all team members.  
+Each meeting is documented in a consistent format, allowing quick navigation and clear reference for all team members.  
 
 ---
 
@@ -52,7 +52,7 @@ Each meeting is documented in a **consistent format**, allowing quick navigation
 - **Format:** In Person  
 
 ### Roll Call  
-- ✅ Present: Ranjit, Gunkeet, Arnav, Kevin, Saad, Lorne, Wijdane 
+- ✅ Present: Ranjit, Gunkeet, Arnav, Kevin, Saad, Lorne, Wijdane  
 - ❌ Absent: –  
 
 ### Progress Report  
@@ -122,5 +122,84 @@ Each meeting is documented in a **consistent format**, allowing quick navigation
 - ✅ **GitHub infrastructure ready** (repos, tech stack, README – Meeting 1.2).  
 - ⏳ **Sprint issue refinement & contribution tracking in progress** (Meeting 1.3).  
 - 🚧 Pending tasks: issue cleanup, subtasks distribution, contribution logs, and completion of first subtasks.  
+
+[🔼 Back to Top](#top)
+
+---
+
+# 🚀 Sprint 2 (September 26 – October 12, 2025)  
+This section records all official meetings held during **Sprint 2**.  
+Each meeting entry outlines progress updates, issues discussed, and the follow-up actions agreed upon by team members.  
+
+---
+
+## 📌 Meeting 2.1  
+### Meeting Information  
+- **Date:** September 27, 2025  
+- **Time:** 14:00 – 15:00 (1 h)  
+- **Format:** Online  
+
+### Roll Call  
+- ✅ Present: Ranjit, Saad, Lorne, Arnav, Kevin, Gunkeet  
+- ❌ Absent: Wijdane  
+
+### Progress Report  
+- Conducted a poll to determine preferred team roles (Frontend, Backend, Documentation, Database, DevOps).  
+- Defined the Sprint 2 plan and deliverables.  
+- Drafted the first UI mock-ups.  
+- Planned the website’s authentication system.  
+- Outlined the initial database structure and integration strategy.  
+
+### Problems Encountered  
+- None raised during this session.  
+
+### Sharing of Information  
+- Everyone confirmed their preferred roles and agreed on next steps for Sprint 2.  
+- UI and backend responsibilities were distributed based on preferences.  
+
+### Action Items  
+- ⏳ Implement login / signup using Supabase (Gunkeet).  
+- ⏳ Set up and manage database structure (Gunkeet).  
+- ⏳ Design UI mockups (All).  
+- ⏳ Implement simple UI components (All).  
+- ⏳ Update contribution logs throughout Sprint 2 (All).  
+
+[🔼 Back to Top](#top)
+
+---
+
+## 📌 Meeting 2.2  
+### Meeting Information  
+- **Date:** October 9, 2025  
+- **Time:** 18:20 – 19:30 (1 h 10 min)  
+- **Format:** In Person  
+
+### Roll Call  
+- ✅ Present: Ranjit, Saad, Lorne, Arnav, Kevin, Gunkeet, Wijdane  
+- ❌ Absent: –  
+
+### Progress Report  
+- Reviewed progress for all members and identified confusion between frontend and backend responsibilities.  
+- Decided that Kevin would rewrite and refine user stories and subtasks for clarity.  
+- Ranjit reassigned remaining tasks to balance workload and avoid overlaps.  
+- Team tested the current website build and gathered usability feedback.  
+- Reminded everyone to update contribution logs regularly.  
+
+### Problems Encountered  
+- Overlap between frontend and backend task assignments caused confusion.  
+
+### Sharing of Information  
+- Kevin to finalize updated issue list and task descriptions.  
+- Ranjit to handle new task assignments and monitor progress.  
+- Everyone to review website usability and note missing elements for improvement.  
+
+### Action Items  
+- ⏳ Rewrite and update user stories / subtasks (Kevin).  
+- ⏳ Assign remaining Sprint 2 tasks (Ranjit).  
+- ⏳ Continue backend development and integration (Arnav).  
+- ⏳ Develop and refine frontend UI components (Saad, Ranjit, Wijdane).  
+- ⏳ Maintain and expand database functionality (Gunkeet).  
+- ⏳ Review website usability and suggest improvements (All).  
+- ⏳ Update individual contribution logs (All).  
 
 [🔼 Back to Top](#top)
