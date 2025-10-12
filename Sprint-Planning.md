@@ -35,69 +35,33 @@ Below you’ll find the issue table for Sprint 1 and Sprint 2, including details
 To refine the user interface, integrate Supabase database features, and ensure smooth collaboration between frontend and backend components to deliver a functional prototype of the website.
 
 ---
+## 🧾 Issue Table  
 
-## Issue Table  
-
-| Title | URL | Assignees | Labels | Estimate | Start Date | End Date |
-|-------|-----|-----------|--------|----------|------------|----------|
-| [USER STORY] Event Listing, Creation & Coordination | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/101 | Ranjit | Frontend, Backend, Coordination, Documentation | 28 points | Sept 26 2025 | Oct 12 2025 |
-| [USER STORY] Database Design & Supabase Integration | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/102 | Gunkeet | Database, Supabase, Authentication, Backend | 20 points | Sept 26 2025 | Oct 12 2025 |
-| [USER STORY] Backend Event Handling & Local Storage | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/103 | Arnav | Backend, Integration, Event Management | 10 points | Sept 26 2025 | Oct 12 2025 |
-| [USER STORY] UI Debugging & Bug Fixing | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/104 | Lorne | Frontend, Debugging, UI Fixes | 6 points | Sept 26 2025 | Oct 12 2025 |
-| [USER STORY] General Debugging & Issue Resolution | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/105 | Saad | Debugging, Frontend, Issue Fixing | 2 points | Sept 26 2025 | Oct 12 2025 |
-| [USER STORY] Filters, Starring & Documentation Updates | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/106 | Wijdane | Frontend, Documentation, Feature Enhancement | 10 points | Sept 26 2025 | Oct 12 2025 |
-| [USER STORY] GitHub Issue Management & Task Tracking | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/107 | Kevin | Project Management, Repository Organization | 2 points | Sept 26 2025 | Oct 12 2025 |
-
----
-
-## 🧭 Sprint Objectives  
-Sprint 2 aims to transition from setup to real functionality. The main objectives are:
-- Implement authentication and user management using Supabase.  
-- Finalize database schema and connect it with event-related UI components.  
-- Design and refine the user interface for event creation and browsing.  
-- Test communication between frontend and backend layers.  
-- Continue documenting all work through GitHub Wiki and Issues.
-
----
-
-## 🧾 Expected Deliverables  
-- Working login and signup system integrated with Supabase.  
-- Operational database for storing and retrieving event data.  
-- Polished UI mockups for main pages (Home, Events, Create Event).  
-- Updated documentation reflecting the new sprint structure and assignments.  
-- Clear, accessible issue tracking and contribution logs for all members.
-
----
-
-## ⚠️ Key Focus Areas  
-- Clarifying ownership between frontend and backend tasks to reduce overlap.  
-- Maintaining consistency between UI design and backend logic.  
-- Improving internal coordination through refined user stories and subtasks.  
-- Ensuring contribution logs are updated regularly for transparency.
+| User Story | Assignees | Labels | Estimate | Start Date | End Date |
+|-------------|------------|---------|----------|-------------|----------|
+| Event Features: Listing, Creation & Management | Ranjit, Wijdane, Arnav, Gunkeet | Frontend, Backend, Feature Enhancement | 37 points | Sept 26 2025 | Oct 12 2025 |
+| Database & Supabase Configuration | Gunkeet | Database | 20 points | Sept 26 2025 | Oct 12 2025 |
+| Documentation & Wiki Updates | Wijdane | Documentation | 6 points | Sept 26 2025 | Oct 12 2025 |
+| Coordination & Project Management | Ranjit, Kevin | Scrum Master, Project Management | 8 points | Sept 26 2025 | Oct 12 2025 |
+| Debugging & Interface Fixes | Lorne, Saad | Frontend, Debugging, Testing | 8 points | Sept 26 2025 | Oct 12 2025 |
 
 ---
 
 ## 📝 Notes  
 
-• During this sprint, the team carefully reviewed each member’s progress and addressed earlier confusion regarding overlapping responsibilities.  
-• Kevin’s work on issue management and story organization was strongly supported by Ranjit, who helped structure and clarify multiple tasks for the team.  
-• Saad and Lorne contributed significantly by debugging and fixing various frontend issues that appeared during integration and testing.  
-• Gunkeet focused on completing the database design and Supabase configuration, while Arnav managed backend connectivity and event data flow.  
-• Wijdane worked on implementing filters, event starring, and maintaining updated documentation throughout the sprint.  
-• The entire team emphasized stronger alignment this sprint, ensuring that work was tracked consistently and communication channels remained active.  
-• All members were reminded to update their contribution logs regularly to maintain transparency and track progress effectively.  
+• Ranjit provided the complete codebase, led event-page frontend work, and coordinated overall progress.  
+• Gunkeet managed database design, Supabase setup, and authentication integration.  
+• Arnav handled backend logic for event management and ensured data consistency.  
+• Wijdane added event filters, starring features, and maintained documentation.  
+• Kevin oversaw GitHub issue tracking and coordination with Ranjit.  
+• Saad and Lorne focused on debugging and UI stability improvements.  
+• The team maintained consistent communication to stay aligned and ensure smooth progress.  
 
 ---
 
 ## 🧩 Sprint Summary  
 
-Sprint 2 represented a major step forward, transforming the foundational setup from Sprint 1 into a working prototype.  
-The team established smoother collaboration between frontend and backend members, successfully integrated the Supabase database, and strengthened overall coordination.  
-
-This sprint also highlighted a key realization: continuous communication and active collaboration are essential to true progress.  
-When members worked in isolation, development slowed noticeably; but when everyone collaborated closely, problems were solved faster and ideas evolved naturally.  
-
-By the end of Sprint 2, the team not only improved the project’s functionality but also grew in teamwork and shared accountability.
-
-
-[🔼 Back to Top](#top)
+Sprint 2 focused on turning the foundational setup from Sprint 1 into a working prototype.  
+The team improved collaboration between frontend and backend, integrated Supabase, and refined the event features.  
+Regular coordination and teamwork proved essential—progress slowed when members worked separately but advanced rapidly when collaborating.  
+By the end of the sprint, the team delivered a functional, stable version of the platform and strengthened communication, planning, and shared accountability for future sprints.
