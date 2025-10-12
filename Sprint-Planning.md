@@ -63,5 +63,5 @@ To refine the user interface, integrate Supabase database features, and ensure s
 
 Sprint 2 focused on turning the foundational setup from Sprint 1 into a working prototype.  
 The team improved collaboration between frontend and backend, integrated Supabase, and refined the event features.  
-Regular coordination and teamwork proved essential—progress slowed when members worked separately but advanced rapidly when collaborating.  
-By the end of the sprint, the team delivered a functional, stable version of the platform and strengthened communication, planning, and shared accountability for future sprints.
+Regular coordination and teamwork was proved essential since progress slowed when members worked separately but advanced rapidly when collaborating.  
+By the end of the sprint, the team delivered a functional, stable version of the platform while strengthening  communication, planning, and shared accountability for future sprints.
