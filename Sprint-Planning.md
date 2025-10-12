@@ -7,16 +7,16 @@ Below you’ll find the issue table for Sprint 1 and Sprint 2, including details
 ---
 
 # 🚀 Sprint 1 (September 11 – September 25, 2025)
-
----  
 ## Issue Table  
 
 | Title | URL | Assignees | Labels | Estimate | Start Date | End Date |
 |-------|-----|-----------|--------|----------|------------|----------|
-| [USER STORY] Repository & Project Setup | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/24#issue-3450565370 | Wijdane, Gunkeet | Administrator, Organizer, documentation | 8 points | Sept 11 2025 | Sept 16 2025 |
-| [USER STORY] Sprint Planning & Documentation | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/25#issue-3450579882 | Ranjit, Kevin | documentation | 8 points | Sept 11 2025 | Sept 16 2025 |
-| [USER STORY] Contribution Logging | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/26#issue-3450588877 | Saad | documentation | 4 points | Sept 17 2025 | Sept 19 2025 |
-| [USER STORY] Team Communication & Workflow Setup | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/28#issue-3450705507 | Arnav, Lorne | documentation | 8 points | Sept 17 2025 | Sept 23 2025 |  
+| [USER STORY] Repository & Project Setup | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/24#issue-3450565370 | Wijdane, Gunkeet | Administrator, Organizer, Documentation | 8 points | Sept 11 2025 | Sept 16 2025 |
+| [USER STORY] Sprint Planning & Documentation | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/25#issue-3450579882 | Ranjit, Kevin | Documentation | 8 points | Sept 11 2025 | Sept 16 2025 |
+| [USER STORY] Contribution Logging | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/26#issue-3450588877 | Saad | Documentation | 4 points | Sept 17 2025 | Sept 19 2025 |
+| [USER STORY] Team Communication & Workflow Setup | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/28#issue-3450705507 | Arnav, Lorne | Documentation | 8 points | Sept 17 2025 | Sept 23 2025 |
+
+---
 
 ---
 
@@ -40,11 +40,13 @@ To refine the user interface, integrate Supabase database features, and ensure s
 
 | Title | URL | Assignees | Labels | Estimate | Start Date | End Date |
 |-------|-----|-----------|--------|----------|------------|----------|
-| [USER STORY] Front-End Development & UI Refinement |  | Saad, Ranjit, Kevin, Wijdane | Frontend, UI, Development |  | Sept 26 2025 | Oct 12 2025 |
-| [USER STORY] Backend Integration & API Improvements |  | Arnav, Lorne | Backend, Integration, Fullstack |  | Sept 26 2025 | Oct 12 2025 |
-| [USER STORY] Database Design & Supabase Configuration |  | Gunkeet | Database, Supabase |  | Sept 26 2025 | Oct 12 2025 |
-| [USER STORY] Documentation & Wiki Updates |  | Ranjit, Wijdane | Documentation |  | Sept 26 2025 | Oct 12 2025 |
-| [USER STORY] Issue Management & Task Creation |  | Kevin | Project Management |  | Sept 26 2025 | Oct 12 2025 |
+| [USER STORY] Event Listing, Creation & Coordination | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/101 | Ranjit | Frontend, Backend, Coordination, Documentation | 28 points | Sept 26 2025 | Oct 12 2025 |
+| [USER STORY] Database Design & Supabase Integration | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/102 | Gunkeet | Database, Supabase, Authentication, Backend | 20 points | Sept 26 2025 | Oct 12 2025 |
+| [USER STORY] Backend Event Handling & Local Storage | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/103 | Arnav | Backend, Integration, Event Management | 10 points | Sept 26 2025 | Oct 12 2025 |
+| [USER STORY] UI Debugging & Bug Fixing | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/104 | Lorne | Frontend, Debugging, UI Fixes | 6 points | Sept 26 2025 | Oct 12 2025 |
+| [USER STORY] General Debugging & Issue Resolution | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/105 | Saad | Debugging, Frontend, Issue Fixing | 2 points | Sept 26 2025 | Oct 12 2025 |
+| [USER STORY] Filters, Starring & Documentation Updates | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/106 | Wijdane | Frontend, Documentation, Feature Enhancement | 10 points | Sept 26 2025 | Oct 12 2025 |
+| [USER STORY] GitHub Issue Management & Task Tracking | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/107 | Kevin | Project Management, Repository Organization | 2 points | Sept 26 2025 | Oct 12 2025 |
 
 ---
 
@@ -76,20 +78,26 @@ Sprint 2 aims to transition from setup to real functionality. The main objective
 ---
 
 ## 📝 Notes  
-* During this sprint, the team reviewed each member’s progress and identified confusion in overlapping tasks.  
-* Kevin took the lead in rewriting user stories and subtasks to provide clearer task structures, while Ranjit reassigned pending items to balance workloads.  
-* The team also performed usability testing on the website and provided feedback on missing elements or potential enhancements.  
-* Gunkeet continued developing the database, while Arnav handled backend integration.  
-* Frontend progress was led by Saad, Kevin, Wijdane, and Ranjit.  
-* All members were reminded to keep their contribution logs updated throughout the sprint.
+
+• During this sprint, the team carefully reviewed each member’s progress and addressed earlier confusion regarding overlapping responsibilities.  
+• Kevin’s work on issue management and story organization was strongly supported by Ranjit, who helped structure and clarify multiple tasks for the team.  
+• Saad and Lorne contributed significantly by debugging and fixing various frontend issues that appeared during integration and testing.  
+• Gunkeet focused on completing the database design and Supabase configuration, while Arnav managed backend connectivity and event data flow.  
+• Wijdane worked on implementing filters, event starring, and maintaining updated documentation throughout the sprint.  
+• The entire team emphasized stronger alignment this sprint, ensuring that work was tracked consistently and communication channels remained active.  
+• All members were reminded to update their contribution logs regularly to maintain transparency and track progress effectively.  
 
 ---
 
 ## 🧩 Sprint Summary  
-Overall, Sprint 2 focused on converting the foundational setup from Sprint 1 into a functioning prototype.  
-The team achieved stronger communication between frontend and backend members, defined clear roles, and integrated the database successfully.  
-The sprint emphasized collaboration, clarity in issue tracking, and ensuring that all core website features began functioning together.
 
----
+Sprint 2 represented a major step forward, transforming the foundational setup from Sprint 1 into a working prototype.  
+The team established smoother collaboration between frontend and backend members, successfully integrated the Supabase database, and strengthened overall coordination.  
+
+This sprint also highlighted a key realization: continuous communication and active collaboration are essential to true progress.  
+When members worked in isolation, development slowed noticeably; but when everyone collaborated closely, problems were solved faster and ideas evolved naturally.  
+
+By the end of Sprint 2, the team not only improved the project’s functionality but also grew in teamwork and shared accountability.
+
 
 [🔼 Back to Top](#top)
