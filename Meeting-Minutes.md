@@ -132,7 +132,6 @@ This section records all official meetings held during **Sprint 2**.
 Each meeting entry outlines progress updates, issues discussed, and the follow-up actions agreed upon by team members.  
 
 ---
-
 ## 📌 Meeting 2.1  
 ### Meeting Information  
 - **Date:** September 27, 2025  
@@ -146,25 +145,27 @@ Each meeting entry outlines progress updates, issues discussed, and the follow-u
 ### Progress Report  
 - Conducted a poll to determine preferred team roles (Frontend, Backend, Documentation, Database, DevOps).  
 - Defined the Sprint 2 plan and deliverables.  
-- Drafted the first UI mock-ups.  
+- Drafted the initial UI mockups.  
 - Planned the website’s authentication system.  
 - Outlined the initial database structure and integration strategy.  
-
-### Problems Encountered  
-- None raised during this session.  
+- Ranjit provided the complete project directory and base code, which included the database creation logic.  
 
 ### Sharing of Information  
-- Everyone confirmed their preferred roles and agreed on next steps for Sprint 2.  
-- UI and backend responsibilities were distributed based on preferences.  
+- Team agreed to refactor the database code and integrate it with Supabase.  
+- Ranjit and Gunkeet will collaborate on backend database improvements.  
+- Everyone confirmed role responsibilities and next steps for Sprint 2.  
 
 ### Action Items  
-- ⏳ Implement login / signup using Supabase (Gunkeet).  
-- ⏳ Set up and manage database structure (Gunkeet).  
-- ⏳ Design UI mockups (All).  
-- ⏳ Implement simple UI components (All).  
-- ⏳ Update contribution logs throughout Sprint 2 (All).  
+- ✅ Provide complete project directory with database creation code — **Ranjit** (Completed after meeting)  
+- ⏳ Refactor hardcoded database logic using environment variables/config files — **Ranjit, Gunkeet** (Ongoing)  
+- ⏳ Integrate updated database logic with Supabase backend — **Gunkeet** (Ongoing)  
+- ⏳ Design UI mockups — **All** (Ongoing)  
+- ⏳ Implement basic UI components — **All** (Ongoing)  
+- ⏳ Update contribution logs throughout Sprint 2 — **All** (Ongoing)  
+- ⏳ Follow up on meeting discussions and assigned responsibilities — **Wijdane** (Ongoing)  
 
 [🔼 Back to Top](#top)
+
 
 ---
 
