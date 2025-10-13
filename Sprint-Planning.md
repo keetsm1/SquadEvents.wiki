@@ -37,13 +37,13 @@ To refine the user interface, integrate Supabase database features, and ensure s
 ---
 ## 🧾 Issue Table  
 
-| User Story | Assignees | Labels | Estimate | Start Date | End Date |
-|-------------|------------|---------|----------|-------------|----------|
-| Event Features: Listing, Creation & Management | Ranjit, Wijdane, Arnav, Gunkeet | Frontend, Backend, Feature Enhancement | 37 points | Sept 26 2025 | Oct 12 2025 |
-| Database & Supabase Configuration | Gunkeet | Database | 20 points | Sept 26 2025 | Oct 12 2025 |
-| Documentation & Wiki Updates | Wijdane | Documentation | 6 points | Sept 26 2025 | Oct 12 2025 |
-| Coordination & Project Management | Ranjit, Kevin | Scrum Master, Project Management | 8 points | Sept 26 2025 | Oct 12 2025 |
-| Debugging & Interface Fixes | Lorne, Saad | Frontend, Debugging, Testing | 8 points | Sept 26 2025 | Oct 12 2025 |
+| User Story | URL | Assignees | Labels | Estimate | Start Date | End Date |
+|-------------|------------|------------|---------|----------|-------------|----------|
+| [USER STORY] Event Features: Listing, Creation & Management | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/43 | Ranjit, Wijdane, Arnav, Gunkeet | Frontend, Backend, Feature Enhancement | 37 points | Sept 26 2025 | Oct 12 2025 |
+| [USER STORY] Database & Supabase Configuration | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/90 | Gunkeet | Database | 20 points | Sept 26 2025 | Oct 12 2025 |
+| [USER STORY] Documentation & Wiki Updates | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/68 | Wijdane | Documentation | 6 points | Sept 26 2025 | Oct 12 2025 |
+| [USER STORY] Coordination & Project Management | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/79 | Ranjit, Kevin | Scrum Master, Project Management | 8 points | Sept 26 2025 | Oct 12 2025 |
+| [USER STORY & ISSUES] Debugging & Interface Fixes | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/77 | Lorne, Saad | Frontend, Debugging, Testing | 8 points | Sept 26 2025 | Oct 12 2025 |
 
 ---
 
