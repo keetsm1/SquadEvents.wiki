@@ -204,3 +204,85 @@ Each meeting entry outlines progress updates, issues discussed, and the follow-u
 - ⏳ Update individual contribution logs (All).  
 
 [🔼 Back to Top](#top)
+
+---
+
+# 🚀 Sprint 3 (October 23 – October 30, 2025)  
+This section records all official meetings held during **Sprint 3**.  
+Each meeting entry outlines progress updates, issues discussed, and the follow-up actions agreed upon by team members.  
+
+---
+
+## 📌 Meeting 3.1  
+### Meeting Information  
+- **Date:** October 23, 2025  
+- **Time:** 18:30 – 19:40 (1h10)  
+- **Format:** In Person  
+
+### Roll Call  
+- ✅ Present: Ranjit, Widjane, Kevin, Lorne, Saad, Gunkeet  
+- ❌ Absent: Arnav  
+
+### Progress Report  
+- Reviewed Sprint 2 achievements and pending issues.  
+- Defined main objectives and priorities for Sprint 3.  
+- Distributed user stories and assigned new roles.  
+- Planned database restructuring and schema integration.  
+- Established documentation and meeting schedule for Sprint 3.  
+
+### Problems Encountered  
+- None raised during this session; team focused on planning and assignments.  
+
+### Sharing of Information  
+- Discussed Sprint 3 focus: RSVP, QR ticket generation, friend features, and analytics dashboards.  
+- Ranjit outlined sprint goal: reach near feature-complete status by end of cycle.  
+- Assignments made for each member (RSVP, tickets, dashboards, database, documentation).  
+- Agreed to maintain daily updates through Discord and GitHub Projects.  
+
+### Action Items  
+- ✅ Set up Supabase database structure for RSVP and analytics — **Arnav**  
+- ⏳ Develop RSVP and cancel RSVP features (US.10, US.13) — **Widjane**  
+- ⏳ Implement QR ticket and admin analytics pages (US.11, US.18) — **Gunkeet**  
+- ⏳ Design organizer dashboards for trends and attendance (US.15–US.19) — **Kevin, Lorne**  
+- ⏳ Write developer onboarding and documentation (US.12) — **Saad**  
+
+[🔼 Back to Top](#top)
+
+---
+
+## 📌 Meeting 3.2  
+### Meeting Information  
+- **Date:** October 30, 2025  
+- **Time:** 18:30 – 19:40 (1h10)  
+- **Format:** Online  
+
+### Roll Call  
+- ✅ Present: Ranjit, Widjane, Kevin, Arnav, Lorne, Saad, Gunkeet  
+- ❌ Absent: –  
+
+### Progress Report  
+- Completed features presented: RSVP flow, QR ticketing, analytics dashboards.  
+- Database schema updates and migration scripts reviewed.  
+- Wiki documentation updated and onboarding guide presented.  
+- Sprint 3 backlog reviewed; discussed minor delays on US.21 (Database Management).  
+- Feedback on UI polish and user experience gathered.  
+
+### Problems Encountered  
+- Slight backlog delay for database management tasks (US.21).  
+- Need for minor UI improvements based on team feedback.  
+
+### Sharing of Information  
+- Supabase schema now supports attendance and event popularity tracking.  
+- Documentation updated with clear setup instructions and Wiki structure.  
+- Team agreed on next steps for finalizing Sprint 3 deliverables and preparing Sprint 4 backlog.  
+
+### Action Items  
+- ⏳ Finalize Database Management (US.21) — **Arnav**  
+- ⏳ Refine UI for tickets and dashboards — **Widjane**  
+- ✅ Complete Sprint 3 documentation and Wiki update — **Saad**  
+- ⏳ Validate Supabase schema and push migration scripts — **Arnav & Lorne**  
+- ⏳ Prepare Sprint 4 backlog and task priorities — **Ranjit & Kevin**  
+- ⏳ Implement UI polish and frontend enhancements — **Widjane**  
+
+[🔼 Back to Top](#top)
+
