@@ -92,14 +92,15 @@ Complete RSVP flow, QR ticket generation, friend features, organizer dashboards,
 
 ## 📝 Notes  
 
-• Friends Management → Arnav implemented friend features for social interactions.  
-• RSVP Flow → Widjane developed RSVP creation and cancellation logic.  
-• Ticketing → Gunkeet implemented QR code generation and ticket display functionality.  
-• Documentation → Saad created wiki structure and developer setup guide.  
-• Event Management → Ranjit handled organizer-facing CRUD features and dashboards.  
-• Attendance & Analytics → Kevin and Lorne implemented dashboards, registration trends, and attendance tracking.  
-• Admin Features → Gunkeet and Ranjit implemented admin approvals, system analytics, and popularity metrics.  
-• Scrum Coordination → Ranjit ensured daily standups, backlog tracking, impediment resolution, and overall team coordination.  
+• Arnav implemented friend features for social interactions.  
+• Widjane developed RSVP creation and cancellation logic.  
+• Gunkeet implemented QR code generation and ticket display functionality.  
+• Saad created wiki structure and developer setup guide.  
+• Ranjit handled organizer-facing CRUD features and dashboards.  
+• Kevin and Lorne implemented dashboards, registration trends, and attendance tracking.  
+• Gunkeet and Ranjit implemented admin approvals, system analytics, and popularity metrics.  
+• Ranjit ensured daily standups, backlog tracking, impediment resolution, and overall team coordination.
+
 
 ---
 
