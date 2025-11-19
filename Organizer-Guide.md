@@ -15,7 +15,32 @@ Use this playbook when onboarding new organizers or demonstrating event-creation
 
 ---
 
-## 2. Register / Login
+## 2. Architecture Snapshot (Organizer View)
+
+Organizers interact with event creation forms, stateful previews, and payout data. The flow below shows how UI state syncs with Supabase.
+
+```mermaid
+flowchart LR
+  Wizard[Create Event Wizard] --> FormStore[Local form state]
+  FormStore --> DraftAPI[db.saveDraftEvent]
+  DraftAPI --> EventsTable[(events)]
+  Wizard --> PublishAction
+  PublishAction --> TicketsTable[(tickets)]
+  PublishAction --> PaymentsRPC[mock_process_payment]
+  Dashboard --> AnalyticsQueries[db.getOrganizerStats]
+  AnalyticsQueries --> Aggregates[(registrations, payments)]
+  Payouts --> RevenueAPI[db.getPayouts]
+  RevenueAPI --> PaymentsTable[(payments)]
+```
+
+**Highlights**
+- Auto-save hits Supabase drafts so organizers can resume later.
+- Publishing orchestrates event + ticket inserts plus optional mock payments.
+- Dashboards aggregate multiple tables; use filters to scope per event.
+
+---
+
+## 3. Register / Login
 
 1. Choose **Organizer** role on the auth dialog.
 2. Sign in with organization email + password (Supabase) or invite link.
@@ -30,7 +55,7 @@ Use this playbook when onboarding new organizers or demonstrating event-creation
 
 ---
 
-## 3. Create an Event
+## 4. Create an Event
 
 1. Click **Create Event** from the dashboard or `/create-event`.
 2. Step 1 **Details** – fill title, description, cover image, schedule, tags.
@@ -46,7 +71,7 @@ Use this playbook when onboarding new organizers or demonstrating event-creation
 
 ---
 
-## 4. Payment & Payout Management
+## 5. Payment & Payout Management
 
 1. Navigate to **Payouts** (`/payouts`) to review revenue KPIs.
 2. The top summary shows total gross, net, and pending transfers.
@@ -61,7 +86,7 @@ Use this playbook when onboarding new organizers or demonstrating event-creation
 
 ---
 
-## 5. Dashboard Navigation
+## 6. Dashboard Navigation
 
 1. Landing dashboard tiles: **Tickets Issued**, **Attendance Rate**, **Revenue**.
 2. The performance chart trends registrations per event over time.
@@ -76,7 +101,7 @@ Use this playbook when onboarding new organizers or demonstrating event-creation
 
 ---
 
-## 6. Quick Reference
+## 7. Quick Reference
 
 - **Tables / RPCs:** `events`, `event_registrations`, `organization_applications`, `mock_process_payment`.
 - **Escalations:** ping #squad-events-ops with event slug, error message, and screenshot.
