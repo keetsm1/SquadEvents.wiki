@@ -15,7 +15,31 @@ This manual walks a student from the first visit to managing tickets and friends
 
 ---
 
-## 2. Register / Login
+## 2. Architecture Snapshot
+
+Student-facing surfaces talk directly to Supabase via typed database helpers. The diagram below highlights how data flows during a typical session.
+
+```mermaid
+flowchart LR
+  User[Student UI] --> Auth(AuthContext)
+  Auth --> Supabase[(Supabase Auth)]
+  User --> Pages[SearchEvents / EventDetails]
+  Pages --> DBHelpers[db.ts helpers]
+  DBHelpers --> Tables[(events + registrations + tickets)]
+  User --> PaymentModal
+  PaymentModal --> RPC[mock_process_payment RPC]
+  Tables --> Realtime[(Realtime Feeds)]
+  Realtime --> User
+```
+
+**Key Takeaways**
+- `AuthContext` ensures session tokens exist before database calls fire.
+- `db` helpers abstract table names so pages only deal with typed responses.
+- Realtime channels refresh tickets/friends without manual refreshes.
+
+---
+
+## 3. Register / Login
 
 1. Click **Get Started** or any protected action to open the auth dialog.
 2. Enter Concordia email + password or choose the one-click mock profile for demos.
@@ -30,7 +54,7 @@ This manual walks a student from the first visit to managing tickets and friends
 
 ---
 
-## 3. Join an Event
+## 4. Join an Event
 
 1. Open **Discover Events** (`/events`) to load cards filtered by campus, date, tags.
 2. Use the left filter rail or quick chips (Today, Free, Friends Attending).
@@ -46,7 +70,7 @@ This manual walks a student from the first visit to managing tickets and friends
 
 ---
 
-## 4. Payment Flow
+## 5. Payment Flow
 
 1. The checkout modal pre-fills your profile and ticket summary.
 2. Pick a payment method (Saved Card, Apple/Google Pay, Mock Card).
@@ -61,7 +85,7 @@ This manual walks a student from the first visit to managing tickets and friends
 
 ---
 
-## 5. Dashboard Navigation
+## 6. Dashboard Navigation
 
 1. From the global nav, open **My Tickets** for upcoming events.
 2. Expand a ticket to reveal QR codes and “Share pass” link.
@@ -76,7 +100,7 @@ This manual walks a student from the first visit to managing tickets and friends
 
 ---
 
-## 6. Quick Reference
+## 7. Quick Reference
 
 - **Primary data tables:** `events`, `event_registrations`, `tickets`, `friendships`.
 - **Where to report issues:** `#squad-events-support` Slack channel with screenshot + console log.
