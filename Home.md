@@ -1,43 +1,54 @@
-# 🎉 Welcome to the `githubers-SOEN341_Project_F25` Wiki!  
+# GitHubers Wiki – Home
 
-This wiki serves as the **knowledge hub** for our project:  
-👉 A **Campus Events & Ticketing Web Application** designed to help students **discover, organize, and attend events** with ease.  
-
-Whether you’re a **student, organizer, or administrator**, this system is built to streamline the event experience from **ticket claiming with QR codes** to **real-time analytics dashboards**.  
+Welcome to the GitHub wiki for the **Squad Events** project (SOEN341 F25). This home page introduces the structure of the wiki so contributors and stakeholders can quickly locate specs, guides, and operational runbooks.
 
 ---
 
-# 🧭 What You’ll Find Here  
+## 📘 What You'll Find
 
-📌 **[Meeting Minutes](https://github.com/keetsm1/githubers-SOEN341_Project_F25/wiki/Meeting-Minutes)**  
-A chronological record of our sprint meetings, decisions, and action items.  
-
-📌 **[Project Design & Architecture](https://github.com/keetsm1/githubers-SOEN341_Project_F25/wiki/Project-Design-and-Architecture)**  
-High-level system design, architecture decisions, and deployment overview.  
-
-📌 **[Sprint Planning](https://github.com/keetsm1/githubers-SOEN341_Project_F25/wiki/Sprint-Planning)**  
-User stories, estimates, and priorities that define each sprint’s scope.   
-
----
-
-# 🚀 Project at a Glance  
-
-- **Frontend:** React.js (with HTML/CSS)  
-- **Backend:** Node.js + Express.js  
-- **Database:** PostgreSQL (Supabase hosted)  
-- **Core Features:**  
-  - Student: Browse events, claim tickets, QR check-in  
-  - Organizer: Event creation, analytics, attendee exports  
-  - Admin: Oversight, moderation, global stats  
+| Section | Description | Primary Files |
+| --- | --- | --- |
+| Project Overview | Vision, roadmap, stakeholder context | `README`, `SprintPlan` |
+| Role Guides | Student, Organizer, Admin experiences | `student_user_guide.md`, `organizer_user_guide.md`, `admin_user_guide.md` |
+| Architecture | System diagrams, API endpoints, data contracts | `SystemArchitecture.md`, `api_endpoints.md` |
+| Operations | Deployment, ticket lifecycle, coding standards | `deployment_guide.md`, `ticket_lifecycle.md`, `styANDCONV.md` |
+| Logs & Minutes | Sprint logs, meeting minutes, retro notes | `Sprint4/Logs`, `Minutes/` |
 
 ---
 
-# 🌟 Our Vision  
+## 🧭 Navigation Map
 
-> *“Simplify campus life by making events more accessible, organized, and data-driven.”*  
-
-This wiki is our **living document**, and it grows alongside the project. Explore, contribute, and help shape the future of campus events!  
+```mermaid
+flowchart TD
+  Home --> Guides[Role Guides]
+  Home --> Architecture
+  Home --> Operations
+  Home --> Sprints
+  Guides --> StudentGuide
+  Guides --> OrganizerGuide
+  Guides --> AdminGuide
+  Architecture --> SystemOverview
+  Architecture --> APIEndpoints
+  Operations --> Deployment
+  Operations --> TicketLifecycle
+  Operations --> StyleGuide
+  Sprints --> SprintPlans
+```
 
 ---
 
-[Start with the Meeting Minutes ➡️](https://github.com/keetsm1/githubers-SOEN341_Project_F25/wiki/Meeting-Minutes)  
+## ✅ Getting Started Checklist
+
+- [ ] Read the [User Manual](user_manual.md) for a high-level walkthrough.
+- [ ] Confirm coding conventions in [styANDCONV.md](../../styANDCONV.md).
+- [ ] Review the latest [Sprint 4 Plan](../SprintPlan.md) to understand current scope.
+- [ ] If deploying or demoing, follow the [Deployment Guide](deployment_guide.md).
+
+---
+
+## 📬 Questions?
+
+- Use the GitHub Discussions board for async clarifications.
+- Tag `@ScrumMaster` (Ranjit) in wiki issues for approvals or structural changes.
+- Log documentation gaps under the Documentation label to ensure they hit the next sprint backlog.
+
