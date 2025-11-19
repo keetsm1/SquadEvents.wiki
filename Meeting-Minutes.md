@@ -286,3 +286,79 @@ Each meeting entry outlines progress updates, issues discussed, and the follow-u
 
 [🔼 Back to Top](#top)
 
+# 🚀 Sprint 4 (November 5 – November 19, 2025)
+
+---
+
+# 📌 Meeting 4.1  
+### Meeting Information  
+- **Date:** November 5, 2025  
+- **Time:** 18:00 – 19:10 (1h10)  
+- **Format:** Hybrid (Discord + EV Junction)
+
+### Roll Call  
+- ✅ Present: Ranjit, Gunkeet, Wijdane, Arnav, Kevin, Saad, Lorne  
+- ❌ Absent: —  
+
+### Progress Report  
+- Reviewed Sprint 3 outcomes and remaining bugs requiring fixes in Sprint 4.  
+- Confirmed Sprint 4 priorities: ticket lifecycle completion, documentation overhaul, deployment pipeline, and platform polish.  
+- All user stories and backlog items reassigned for balanced workload.  
+- Planned refresh of system architecture and wiki layout for final delivery.  
+- Outlined expectations for client demo and hand-off package.  
+
+### Problems Encountered  
+- No major blockers, but several tasks from Sprint 3 require refinement before continuation.  
+
+### Sharing of Information  
+- Sprint 4 will focus heavily on platform reliability, documentation quality, and release readiness.  
+- Deployment testing will be done mid-sprint to ensure a stable version for client review.  
+- Documentation epic distributed across team members for parallel progress.  
+
+### Action Items  
+- ⏳ Implement payments SQL + mock RPC rollout plan — **Arnav, Lorne**  
+- ⏳ Draft Student/Organizer/Admin guide updates — **Wijdane, Saad**  
+- ⏳ Prep deployment checklist + CI scaffold — **Ranjit**  
+- ⏳ Add payout metrics to organizer dashboard — **Kevin, Gunkeet**  
+- ✅ Compile Sprint 4 backlog in GitHub Projects — **Ranjit**  
+
+[🔼 Back to Top](#top)
+
+---
+
+# 📌 Meeting 4.2  
+### Meeting Information  
+- **Date:** November 14, 2025  
+- **Time:** 19:00 – 20:05 (1h05)  
+- **Format:** Virtual (Discord Voice + Screen Share)
+
+### Roll Call  
+- ✅ Present: Ranjit, Gunkeet, Wijdane, Arnav, Kevin, Saad, Lorne  
+- ❌ Absent: —  
+
+### Progress Report  
+- Demoed full ticket lifecycle: reservation → payment simulation → QR generation → validation → analytics.  
+- Payment receipts persist correctly; dashboards now show payout metrics.  
+- Documentation bundle (role guides, lifecycle documentation, deployment guide, user manual) now in review.  
+- Ranjit validated deployment steps live using `npm run build`.  
+- Identified missing architecture diagrams for role guides and wiki landing page.  
+- Confirmed sprint review date and client-ready build requirements.  
+
+### Problems Encountered  
+- Missing diagrams caused delays in documentation finalization.  
+
+### Sharing of Information  
+- Documentation deadline set to **Nov 17**.  
+- Deployment validation successful; minor warnings acceptable.  
+- Final sprint review scheduled for **Nov 19** with working demo instance.  
+
+### Action Items  
+- ✅ Add architecture block diagrams to role guides — **Wijdane, Saad**  
+- ✅ Finalize deployment guide + run mock deployment — **Ranjit**  
+- ✅ Implement payouts + capacity alerts in dashboards — **Kevin, Gunkeet**  
+- ✅ Ticket lifecycle diagram + Wiki home page — **Saad**  
+- ✅ Regression test checklist + Python scenario scripts — **Team**  
+
+[🔼 Back to Top](#top)
+
+
