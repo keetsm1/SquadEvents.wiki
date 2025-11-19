@@ -15,7 +15,34 @@ Admins oversee approvals, analytics, and platform health. This guide delivers a 
 
 ---
 
-## 2. Register / Login
+## 2. Architecture Snapshot (Admin Control Plane)
+
+Admins operate on a superset of data, combining event, organization, payments, and system telemetry streams. The diagram illustrates how moderation actions propagate.
+
+```mermaid
+flowchart LR
+  AdminUI[Admin Shell] --> ModerationQueue
+  ModerationQueue --> EventDrawer
+  EventDrawer --> ApproveAction
+  ApproveAction --> EventsTable[(events)]
+  ApproveAction --> OrgsTable[(organization_applications)]
+  AdminUI --> PaymentsView
+  PaymentsView --> PaymentAPI[db.getPayments]
+  PaymentAPI --> PaymentsTable[(payments)]
+  AdminUI --> DashboardMetrics
+  DashboardMetrics --> Aggregations[(profiles, tickets, registrations)]
+  Aggregations --> Alerts
+  Alerts --> AdminUI
+```
+
+**Notes**
+- Every admin action logs to `admin_activity_log` (enable via SQL migration).
+- Aggregation queries are paginated; use filters to narrow load on Supabase.
+- Alerts combine Supabase logs + custom heuristics (e.g., chargeback thresholds).
+
+---
+
+## 3. Register / Login
 
 1. Select **Admin** role inside the auth dialog (requires role flag in `profiles`).
 2. Enter credentials; MFA is mandatory via authenticator app.
@@ -30,7 +57,7 @@ Admins oversee approvals, analytics, and platform health. This guide delivers a 
 
 ---
 
-## 3. Event Moderation
+## 4. Event Moderation
 
 1. Go to **Events → Pending Review**.
 2. Left column lists submissions with status chips; select one to open details.
@@ -45,7 +72,7 @@ Admins oversee approvals, analytics, and platform health. This guide delivers a 
 
 ---
 
-## 4. Payment Oversight
+## 5. Payment Oversight
 
 1. Open **Payments** for transaction monitoring.
 2. Alert strip summarizes chargebacks and payout blocks.
@@ -60,7 +87,7 @@ Admins oversee approvals, analytics, and platform health. This guide delivers a 
 
 ---
 
-## 5. Command Center Dashboard
+## 6. Command Center Dashboard
 
 1. KPIs across the top: **Active Events**, **Daily Check-ins**, **New Organizations**, **Revenue**.
 2. Middle panels show role mix pie chart, map of venue hotspots, and moderation queue length.
@@ -74,7 +101,7 @@ Admins oversee approvals, analytics, and platform health. This guide delivers a 
 
 ---
 
-## 6. Quick Reference
+## 7. Quick Reference
 
 - **Tables / RPCs:** `events`, `organization_applications`, `payments`, `tickets`, `mock_process_payment`.
 - **Audit Trails:** stored in Supabase `admin_activity_log` (enable via SQL script).
