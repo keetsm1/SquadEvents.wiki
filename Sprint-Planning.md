@@ -79,14 +79,14 @@ Complete RSVP flow, QR ticket generation, friend features, organizer dashboards,
 
 | Title | URL | Assignees | Labels | Estimate | Start Date | End Date |
 |-------|-----|-----------|--------|----------|------------|----------|
-| [USER STORY] Friends Management | [#63](https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/63) | Arnav | Student, Frontend, Backend | 11 points | Oct 13 2025 | Nov 1 2025 |
-| [USER STORY] RSVP Flow | [#97](https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/97) <br> [#107](https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/107) | Widjane | Student, Frontend, Backend | 20 points | Oct 13 2025 | Nov 1 2025 |
-| [USER STORY] Ticketing & QR Generation | [#101](https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/101) | Gunkeet | Student, Frontend | 5 points | Oct 13 2025 | Nov 1 2025 |
-| [USER STORY] Documentation & Wiki | [#145](https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/145) <br> [#146](https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/146) <br> [#147](https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/147) | Saad | Documentation | 9 points | Oct 13 2025 | Nov 1 2025 |
-| [USER STORY] Event Management by Organizer | [#149](https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/149) <br> [#151](https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/151) <br> [#152](https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/152) | Ranjit | Organizer, Frontend, Backend | 7 points | Oct 13 2025 | Nov 1 2025 |
-| [USER STORY] Attendance & Analytics Dashboards | [#114](https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/114) <br> [#118](https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/118) <br> [#121](https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/121) | Kevin, Lorne | Organizer, Frontend, Backend, Analytics | 20 points | Oct 13 2025 | Nov 1 2025 |
-| [USER STORY] Admin Features & Approval | [#124](https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/124) <br> [#127](https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/127) <br> [#150](https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/150) <br> [#153](https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/153) <br> [#154](https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/154) | Gunkeet, Ranjit | Admin, Backend | 19 points | Oct 13 2025 | Nov 1 2025 |
-| [USER STORY] Scrum Master Coordination | [#156](https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/156) <br> [#157](https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/157) <br> [#158](https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/158) <br> [#159](https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/159) <br> [#160](https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/160) | Ranjit | Scrum Master, Coordination | 11 points | Oct 13 2025 | Nov 1 2025 |
+| [USER STORY] Friends Management | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/63 | Arnav | Student, Frontend, Backend | 11 points | Oct 13 2025 | Nov 1 2025 |
+| [USER STORY] RSVP Flow | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/97  | Widjane | Student, Frontend, Backend | 20 points | Oct 13 2025 | Nov 1 2025 |
+| [USER STORY] Ticketing & QR Generation | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/101 | Gunkeet | Student, Frontend | 5 points | Oct 13 2025 | Nov 1 2025 |
+| [USER STORY] Documentation & Wiki | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/145 | Saad | Documentation | 9 points | Oct 13 2025 | Nov 1 2025 |
+| [USER STORY] Event Management by Organizer | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/149 | Ranjit | Organizer, Frontend, Backend | 7 points | Oct 13 2025 | Nov 1 2025 |
+| [USER STORY] Attendance & Analytics Dashboards | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/114  | Kevin, Lorne | Organizer, Frontend, Backend, Analytics | 20 points | Oct 13 2025 | Nov 1 2025 |
+| [USER STORY] Admin Features & Approval | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/124 | Gunkeet, Ranjit | Admin, Backend | 19 points | Oct 13 2025 | Nov 1 2025 |
+| [USER STORY] Scrum Master Coordination | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/156  | Ranjit | Scrum Master, Coordination | 11 points | Oct 13 2025 | Nov 1 2025 |
 
 ---
 
@@ -109,4 +109,45 @@ Complete RSVP flow, QR ticket generation, friend features, organizer dashboards,
 Sprint 3 focused on completing key features (RSVP, ticketing, friend management, dashboards, admin analytics) while maintaining Scrum coordination and documentation updates.  
 All user stories and linked tasks were addressed within their respective feature groups, ensuring organized delivery and end-to-end completion.  
 The team maintained daily updates via GitHub and Discord, achieving near feature-complete status by the end of Sprint 3.
+
+---
+# 🚀 Sprint 4 (November 03 – November 24, 2025)
+
+### 🎯 Sprint Goal  
+Complete payment system, mobile responsiveness, testing automation, deployment pipeline, documentation, and bug fixes while preparing the system for production readiness and final presentation.
+
+---
+
+## 🧾 Issue Table  
+
+| Title | URL | Assignees | Labels | Estimate | Start Date | End Date |
+|-------|-----|-----------|--------|----------|------------|----------|
+| [USER STORY] Database Updation | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/155 | Arnav | Backend, Feature | 8 points | Nov 3 2025 | Nov 24 2025 |
+| [USER STORY] Payment System | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/170 | Wijdane | Backend, Payment, Feature | 12 points | Nov 3 2025 | Nov 24 2025 |
+| [USER STORY] Full Documentation Process | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/176 | Ranjit | Documentation | 12 points | Nov 3 2025 | Nov 24 2025 |
+| [USER STORY] Manual Testing | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/183 | Saad | Testing, QA | 10 points | Nov 3 2025 | Nov 24 2025 |
+| [USER STORY] CI/CD Pipeline | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/185 | Lorne | DevOps, Deployment | 7 points | Nov 3 2025 | Nov 24 2025 |
+| [USER STORY] Organizer Bug Fixing (Event Deletion) | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/189 | Gunkeet | Backend, Bugfix | 5 points | Nov 3 2025 | Nov 24 2025 |
+| [USER STORY] Final Presentation & Demo | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/200 | Ranjit | Presentation, Delivery | 6 points | Nov 3 2025 | Nov 24 2025 |
+| [USER STORY] Automated Testing Suite & Integration Tests | https://github.com/keetsm1/githubers-SOEN341_Project_F25/issues/194 | Arnav, Gunkeet | Testing, Automation | 14 points | Nov 3 2025 | Nov 24 2025 |
+
+---
+
+## 📝 Notes  
+
+• Arnav handled database model updates and co-led the automated testing suite.  
+• Wijdane developed the full payment workflow including backend validation and mock processing.  
+• Ranjit created complete technical and user documentation plus coordinated the final presentation.  
+• Saad conducted manual testing across devices and browsers, filing QA issues.  
+• Lorne configured CI/CD pipelines and deployed production-ready builds.  
+• Gunkeet resolved organizer-related event deletion bugs and contributed to automated testing.  
+• The team collectively set up regression testing, performance monitoring, and deployment verification.  
+
+---
+
+## 🧩 Sprint Summary  
+
+Sprint 4 centered on production readiness and final system stabilization.  
+Major accomplishments include implementing the payment system, completing documentation, establishing CI/CD pipelines, performing extensive testing, and resolving critical organizer-side bugs.  
+All user stories were completed, culminating in a fully tested, documented, and deployment-ready application prepared for the final project demonstration.
 
