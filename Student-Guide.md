@@ -45,7 +45,7 @@ flowchart LR
 2. Enter Concordia email + password or choose the one-click mock profile for demos.
 3. Approve Supabase magic-link (production) or continue immediately (mock mode).
 4. On success, you land on the `Index` page with personalized hero content.
-<img width="1019" height="628" alt="image1" src="https://github.com/user-attachments/assets/589ecbc1-5519-4f8f-bd17-c1979d73defd" />
+<img width="919" height="628" alt="image1" src="https://github.com/user-attachments/assets/589ecbc1-5519-4f8f-bd17-c1979d73defd" />
 
 
 **Tips**
@@ -61,7 +61,7 @@ flowchart LR
 3. Click a card to open **Event Details** and review schedule, map, ticket types.
 4. Press **Join Event** to launch the registration drawer.
 5. Select ticket quantity (honors remaining capacity) and continue to checkout.
-<img width="1092" height="650" alt="image" src="https://github.com/user-attachments/assets/f3fe8132-c43c-4c07-aeb0-53045700536f" />
+<img width="892" height="620" alt="image" src="https://github.com/user-attachments/assets/f3fe8132-c43c-4c07-aeb0-53045700536f" />
 
 
 
@@ -77,8 +77,7 @@ flowchart LR
 2. Pick a payment method (Saved Card, Apple/Google Pay, Mock Card).
 3. Confirm terms, then click **Confirm & Pay** to call `mock_process_payment`.
 4. Wait for the “Ticket confirmed” toast; the modal closes automatically.
-
-![Student Payment Flow](images/student-payment-flow.png)
+<img width="854" height="626" alt="image00" src="https://github.com/user-attachments/assets/644d3d5e-a773-4c87-9c4b-6769d82fe0ce" />
 
 **Verification**
 - Check **My Tickets** for the new QR code entry.
@@ -92,7 +91,7 @@ flowchart LR
 2. Expand a ticket to reveal QR codes and “Share pass” link.
 3. Switch to **Friends** to accept requests or view friends’ events.
 4. Use the notification bell to review payment receipts and event updates.
-<img width="1019" height="625" alt="image4" src="https://github.com/user-attachments/assets/de2639d5-aead-46c0-801e-25140ef6d129" />
+<img width="919" height="625" alt="image4" src="https://github.com/user-attachments/assets/de2639d5-aead-46c0-801e-25140ef6d129" />
 
 
 **Troubleshooting**
