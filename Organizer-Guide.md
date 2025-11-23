@@ -46,8 +46,8 @@ flowchart LR
 2. Sign in with organization email + password (Supabase) or invite link.
 3. Complete the 2FA code (email or authenticator) when prompted.
 4. Upon success, you are redirected to the organizer dashboard shell.
+<img width="918" height="629" alt="image55" src="https://github.com/user-attachments/assets/33d7dbf4-5ff2-48a0-b887-c3c5ba447594" />
 
-![Organizer Login Screen](images/organizer-register-login.png)
 
 **Notes**
 - Role metadata lives in `profiles.role`; ensure the value is `organizer`.
@@ -61,9 +61,10 @@ flowchart LR
 2. Step 1 **Details** – fill title, description, cover image, schedule, tags.
 3. Step 2 **Tickets** – configure capacities, pricing, and payment staging.
 4. Step 3 **Publish** – preview card, toggle visibility (draft/published), confirm.
-5. On publish, the new event appears in **Event History** and public feeds.
+5. On publish,the new event appears in **Event History** and public feeds.
 
-![Create Event Wizard](images/organizer-create-event.png)
+<img width="911" height="618" alt="image4" src="https://github.com/user-attachments/assets/707690fb-c983-4f02-b26e-268b273fd587" />
+
 
 **Pro Tips**
 - Use the preview pane to sanity-check hero art and CTA text.
@@ -77,8 +78,9 @@ flowchart LR
 2. The top summary shows total gross, net, and pending transfers.
 3. The payout table lists each event payout with amount, destination, and status.
 4. Click **Export CSV** to hand finance a reconciliation file.
+<img width="919" height="626" alt="image8" src="https://github.com/user-attachments/assets/de8fdcfc-98bf-4d59-98c4-aa9ee2c5551c" />
 
-![Organizer Payment Overview](images/organizer-payment-flow.png)
+
 
 **Monitoring**
 - Failed payouts surface red badges; click row to retry via Supabase function.
@@ -92,8 +94,8 @@ flowchart LR
 2. The performance chart trends registrations per event over time.
 3. Quick actions on the right open **Scan**, **Duplicate Event**, **Edit Event**.
 4. Notifications summarize approvals, payout alerts, and attendee messages.
+<img width="918" height="607" alt="image9" src="https://github.com/user-attachments/assets/62bdad49-5c5c-46bb-9e16-55145ba3962c" />
 
-![Organizer Dashboard](images/organizer-dashboard.png)
 
 **Troubleshooting**
 - Missing events? Check `organizations` table for approval status.
