@@ -48,8 +48,8 @@ flowchart LR
 2. Enter credentials; MFA is mandatory via authenticator app.
 3. Successful login shows a security banner reminding to log out on shared kiosks.
 4. Redirect lands on the **Admin Command Center**.
+<img width="1909" height="917" alt="im2" src="https://github.com/user-attachments/assets/9f94ae40-b686-47c6-901f-b5ff73b488ce" />
 
-![Admin Login Screen](images/admin-register-login.png)
 
 **Security**
 - Admin sessions expire after 15 minutes idle; keep console windows minimized.
@@ -63,8 +63,7 @@ flowchart LR
 2. Left column lists submissions with status chips; select one to open details.
 3. The drawer shows metadata, attachments, and history.
 4. Click **Approve** or **Reject** (requires note); actions propagate to Supabase triggers.
-
-![Admin Event Review](images/admin-manage-event.png)
+<img width="1919" height="929" alt="im2" src="https://github.com/user-attachments/assets/1a1bd695-ef5f-44c1-b848-1afd81f82ffa" />
 
 **Guidelines**
 - Always verify organizer verification documents before approving paid events.
@@ -78,8 +77,8 @@ flowchart LR
 2. Alert strip summarizes chargebacks and payout blocks.
 3. Filter the table by status (Capturing, Paid, Refunded, Failed).
 4. Selecting a row exposes the audit log of RPC calls for that transaction.
+<img width="1914" height="919" alt="im3" src="https://github.com/user-attachments/assets/e96e53cb-7450-4ea0-b4cd-02cd5d40475f" />
 
-![Admin Payment Oversight](images/admin-payment-flow.png)
 
 **Escalations**
 - Chargeback > $250 triggers Slack + email notifications.
@@ -92,8 +91,8 @@ flowchart LR
 1. KPIs across the top: **Active Events**, **Daily Check-ins**, **New Organizations**, **Revenue**.
 2. Middle panels show role mix pie chart, map of venue hotspots, and moderation queue length.
 3. Right rail surfaces action cards: overdue approvals, system alerts, policy reminders.
+<img width="1917" height="923" alt="img4" src="https://github.com/user-attachments/assets/ef351dd3-f246-4af1-8392-c764a8704e94" />
 
-![Admin Dashboard](images/admin-dashboard.png)
 
 **Operations**
 - Schedule morning reviews (9 AM) for backlog; target queue < 10.
