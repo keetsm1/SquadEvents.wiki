@@ -63,7 +63,7 @@ flowchart LR
 2. Left column lists submissions with status chips; select one to open details.
 3. The drawer shows metadata, attachments, and history.
 4. Click **Approve** or **Reject** (requires note); actions propagate to Supabase triggers.
-<img width="1919" height="929" alt="im2" src="https://github.com/user-attachments/assets/1a1bd695-ef5f-44c1-b848-1afd81f82ffa" />
+<img width="1019" height="629" alt="im2" src="https://github.com/user-attachments/assets/1a1bd695-ef5f-44c1-b848-1afd81f82ffa" />
 
 **Guidelines**
 - Always verify organizer verification documents before approving paid events.
