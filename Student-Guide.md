@@ -45,8 +45,8 @@ flowchart LR
 2. Enter Concordia email + password or choose the one-click mock profile for demos.
 3. Approve Supabase magic-link (production) or continue immediately (mock mode).
 4. On success, you land on the `Index` page with personalized hero content.
+<img width="1019" height="628" alt="image1" src="https://github.com/user-attachments/assets/589ecbc1-5519-4f8f-bd17-c1979d73defd" />
 
-![Student Registration Screen](images/student-register-login.png)
 
 **Tips**
 - Use the *Remember me* toggle for repeated demos.
@@ -61,8 +61,9 @@ flowchart LR
 3. Click a card to open **Event Details** and review schedule, map, ticket types.
 4. Press **Join Event** to launch the registration drawer.
 5. Select ticket quantity (honors remaining capacity) and continue to checkout.
+<img width="1092" height="650" alt="image" src="https://github.com/user-attachments/assets/f3fe8132-c43c-4c07-aeb0-53045700536f" />
 
-![Student Join Event Screen](images/student-join-event.png)
+
 
 **Shortcuts**
 - Bookmark events with the ⭐ icon to surface them in **Starred Events**.
@@ -91,8 +92,8 @@ flowchart LR
 2. Expand a ticket to reveal QR codes and “Share pass” link.
 3. Switch to **Friends** to accept requests or view friends’ events.
 4. Use the notification bell to review payment receipts and event updates.
+<img width="1019" height="625" alt="image4" src="https://github.com/user-attachments/assets/de2639d5-aead-46c0-801e-25140ef6d129" />
 
-![Student Dashboard Overview](images/student-dashboard.png)
 
 **Troubleshooting**
 - Empty lists usually mean Supabase session expired—re-login via avatar menu.
